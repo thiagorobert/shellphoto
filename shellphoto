@@ -1,0 +1,7 @@
+#!/bin/bash
+# shellphoto - Display random image in terminal
+# Add this to your .bashrc: /path/to/shellphoto/shellphoto
+
+cd "$(dirname "$0")"
+uv run main.py
+
